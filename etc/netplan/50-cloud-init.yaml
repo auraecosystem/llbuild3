@@ -4,7 +4,7 @@ config:
     ethernets:
       eth1:
         addresses:
-          - 10.10.101.20/24
+          - 10.10.101.20/22
         gateway4: 10.10.101.1
         nameservers:
           addresses:
