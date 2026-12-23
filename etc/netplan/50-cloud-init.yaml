@@ -1,0 +1,11 @@
+config:
+  cloud-init.network-config: |
+    version: 2
+    ethernets:
+      eth1:
+        addresses:
+          - 10.10.101.20/24
+        gateway4: 10.10.101.1
+        nameservers:
+          addresses:
+            - 10.10.10.254
